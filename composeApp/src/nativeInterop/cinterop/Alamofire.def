@@ -1,0 +1,4 @@
+depends = Dispatch, Foundation
+language = Objective-C
+package = external.Alamofire
+modules = Alamofire

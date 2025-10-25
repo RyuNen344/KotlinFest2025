@@ -1,0 +1,10 @@
+ARCHS = arm64
+ARCHS[sdk=iphonesimulator*] = arm64
+
+EXCLUDED_ARCHS = $(inherited)
+EXCLUDED_ARCHS[sdk=iphoneos*] = armv7 armv7s i386 x86_64
+EXCLUDED_ARCHS[sdk=iphonesimulator*] = i386 x86_64
+
+SWIFT_INSTALL_OBJC_HEADER　= YES
+BUILD_LIBRARY_FOR_DISTRIBUTION = YES
+SKIP_INSTALL = NO

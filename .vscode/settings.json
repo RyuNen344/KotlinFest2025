@@ -1,0 +1,6 @@
+{
+  "markdown.marp.themes": [
+    "https://github.com/zerosum/azusa3-marp-theme/releases/download/v1.0.1/azusa3.css"
+  ],
+  "sweetpad.build.xcodeWorkspacePath": "iosApp/iosApp.xcodeproj/project.xcworkspace"
+}

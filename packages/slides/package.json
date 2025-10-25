@@ -1,0 +1,14 @@
+{
+  "name": "@KotlinFest2025/slide",
+  "author": "RyuNen344",
+  "engineStrict": true,
+  "main": "src/index.js",
+  "packageManager": "pnpm@10.14.0",
+  "repository": {
+    "directory": "packages/slide",
+    "type": "git",
+    "url": "https://github.com/RyuNen344/KotlinFest2025"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}

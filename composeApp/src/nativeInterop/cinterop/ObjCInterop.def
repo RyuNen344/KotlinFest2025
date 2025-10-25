@@ -1,0 +1,4 @@
+depends = Dispatch, Foundation, Alamofire
+language = Objective-C
+package = external.ObjCInterop
+modules = ObjCInterop
