@@ -1,0 +1,26 @@
+{
+  "name": "KotlinFest2025",
+  "author": "RyuNen344",
+  "engines": {
+    "node": ">=22.12.0",
+    "pnpm": ">=10.15.0"
+  },
+  "keywords": [],
+  "packageManager": "pnpm@10.15.0",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RyuNen344/DroidKaigi2025-talk"
+  },
+  "scripts": {
+    "format": "biome format"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@biomejs/biome": "^2.2.2",
+    "@marp-team/marp-cli": "^4.2.3",
+    "rimraf": "^6.0.1"
+  }
+}
