@@ -13,6 +13,7 @@
 *.iml
 .kotlin
 .gradle
+.buildcache
 **/build/
 xcuserdata
 !src/**/build/
